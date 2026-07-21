@@ -9,6 +9,31 @@ export const education: Education[] = [
     description:
       "Foco em sistemas distribuídos, engenharia de software e teoria da computação. TCC em algoritmos de consenso.",
   },
+  {
+    institution: "SESI / SENAI - SOBRADINHO",
+    title: "Técnico em Informática para Internet",
+    period: "01/2023 — 12/2024",
+    kind: "degree",
+    description:
+      "Técnico em Informática para Internet formado em 2024 pelo SESI/SENAI SOBRADINHO.",
+  },
+  {
+    institution: "Fundação Bradesco",
+    title: "Banco de dados",
+    period: "12/2025",
+    kind: "course",
+    description:
+      "Administrando Banco de Dados, Implementando Banco de Dados e Modelagem de Dados.",
+  },
+  {
+    institution: "Escola do Trabalhador 4.0",
+    title: "Curso de Excel",
+    period: "05/2026",
+    kind: "course",
+    description:
+      "Excel 365",
+  },
+
   // {
   //   institution: "Rocketseat",
   //   title: "Ignite — Trilha Full Stack",
