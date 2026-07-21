@@ -1,0 +1,27 @@
+import { useEffect, useState } from "react";
+
+export function useActiveSection(ids: readonly string[], offset = 120) {
+  const [active, setActive] = useState<string>(ids[0] ?? "");
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const handler = () => {
+      const scroll = window.scrollY + offset;
+      let current = ids[0] ?? "";
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scroll) {
+          current = id;
+        }
+      }
+      setActive(current);
+    };
+
+    handler();
+    window.addEventListener("scroll", handler, { passive: true });
+    return () => window.removeEventListener("scroll", handler);
+  }, [ids, offset]);
+
+  return active;
+}
